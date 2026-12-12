@@ -13,7 +13,7 @@
 | [ATS CV Optimizer](https://github.com/Yassine-Benchekroun/ats-cv-optimizer) | Local AI tool that tailors a master CV to a job description and exports an ATS-friendly PDF | FastAPI · Streamlit · Ollama · Pydantic |
 | [AI Internship Hunter](https://github.com/Yassine-Benchekroun/ai-internship-hunter-dashboard) | Opportunity dashboard with application tracking and email drafts | Supabase/PostgreSQL · TypeScript · JavaScript · GitHub Actions |
 | [E-commerce Storefront](https://github.com/Yassine-Benchekroun/Custom-E-commerce-Storefront-Cart-System) | Responsive store with zoom galleries, live cart and 4-state inventory tracking | HTML · CSS · JavaScript |
-| [Matrix Calculator](https://github.com/Yassine-Benchekroun/advanced-scientific-calculator) | Desktop linear-algebra calculator with exact symbolic results | Python · Tkinter · NumPy · SymPy |
+| [SmartDeadline](https://github.com/Yassine-Benchekroun/smart-deadline) | Android app (in development) for tracking household, vehicle, personal and university deadlines in Morocco, with reminders, calendar and admin tools | Flutter · Dart · Supabase/PostgreSQL · Edge Functions |
 | [ClassiBench](https://github.com/Yassine-Benchekroun/ClassiBench-ML-Comparison) | Benchmark of logistic regression vs. SVM kernels | scikit-learn · pandas |
 
 ## 🛠 Tech stack

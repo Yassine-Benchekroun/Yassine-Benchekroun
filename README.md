@@ -1,19 +1,37 @@
-# About Me 👨‍💻
-### AI Engineering Student — Intelligent Systems & Software Engineer 🧠
+# Hi, I'm Yassine Hamda Benchekroun 👋
 
-Third-year AI Engineering student with strong foundations in supervised machine learning and a growing interest in building complete applications from databases to user interfaces. I enjoy creating practical solutions like intelligent parking systems and interactive software projects.
+**Third-year AI Engineering student at UEMF (Fez, Morocco)**, focused on machine learning and computer vision, and on turning models into complete applications, from database to user interface.
 
-### 🛠 Skills
+🎯 **Open to internships (2–3 months) starting July 2027**
+🌐 **Portfolio:** [yassine-benchekroun.github.io](https://yassine-benchekroun.github.io)
 
-* **Machine Learning:** Supervised & Unsupervised Learning, Data Scraping, Data Cleaning
-* **Deep Learning:** Neurol Networks
-* **Programming:** Python, C++, Java, MATLAB, R
-* **Hardware & Embedded:** Arduino
-* **GUI & Game Dev:** SFML
-* **Web & App Dev:** HTML, CSS, JavaScript *(learning to integrate ML with full apps)*
-* **Database & Cloud:** Firebase, SQL, NoSQL, SQL/PL-SQL
+## 🚀 Featured projects
 
----
+| Project | What it does | Stack |
+|---|---|---|
+| [DentaVision AI](https://github.com/Yassine-Benchekroun/cephalometric-landmark-detection) | Detects 19 cephalometric landmarks on X-rays and runs Steiner analysis; peak SDR 80.28% on the ISBI 2015 benchmark | PyTorch · EfficientNet-B4 · OpenCV · Streamlit |
+| [ATS CV Optimizer](https://github.com/Yassine-Benchekroun/ats-cv-optimizer) | Local AI tool that tailors a master CV to a job description and exports an ATS-friendly PDF | FastAPI · Streamlit · Ollama · Pydantic |
+| [AI Internship Hunter](https://github.com/Yassine-Benchekroun/ai-internship-hunter-dashboard) | Opportunity dashboard with application tracking and email drafts | Supabase/PostgreSQL · TypeScript · JavaScript · GitHub Actions |
+| [E-commerce Storefront](https://github.com/Yassine-Benchekroun/Custom-E-commerce-Storefront-Cart-System) | Responsive store with zoom galleries, live cart and 4-state inventory tracking | HTML · CSS · JavaScript |
+| [Matrix Calculator](https://github.com/Yassine-Benchekroun/advanced-scientific-calculator) | Desktop linear-algebra calculator with exact symbolic results | Python · Tkinter · NumPy · SymPy |
+| [ClassiBench](https://github.com/Yassine-Benchekroun/ClassiBench-ML-Comparison) | Benchmark of logistic regression vs. SVM kernels | scikit-learn · pandas |
 
-### 🚀 For detailed project information and docs, visit my portfolio:
-## [🌐 yassine-benchekroun.github.io](https://yassine-benchekroun.github.io/)
+## 🛠 Tech stack
+
+- **Languages:** Python, Java, C/C++, SQL & PL/SQL, JavaScript, TypeScript, R, MATLAB, Dart, HTML/CSS
+- **AI & machine learning:** PyTorch, scikit-learn, OpenCV, pandas, NumPy, SymPy, supervised & unsupervised learning, deep learning / neural networks, computer vision, LLMs (Ollama), prompt engineering, data scraping & cleaning
+- **Backend & data:** FastAPI, Pydantic, Supabase, PostgreSQL, Firebase, SQL & NoSQL databases
+- **Frontend & apps:** Streamlit, Tkinter, Flutter (learning), SFML (game development)
+- **Cybersecurity:** Kali Linux, Wireshark, network security, ethical hacking
+- **Embedded:** Arduino
+- **Software engineering:** UML, data structures & algorithms, object-oriented programming
+- **Tools:** Git, GitHub, GitHub Actions, GitHub Pages, VS Code, Code::Blocks, ProjectLibre, Enterprise Architect
+
+## 🏅 Certifications
+GitHub Foundations · Ethical Hacking · Prompt Engineering · Python for Data Structures
+
+## 🌍 Languages
+Arabic · English · French · Spanish
+
+## 📫 Contact
+[Portfolio](https://yassine-benchekroun.github.io) · [LinkedIn](https://www.linkedin.com/in/yassine-hamda-benchekroun)

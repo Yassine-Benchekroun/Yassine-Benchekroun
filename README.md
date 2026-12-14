@@ -13,7 +13,7 @@
 | [ATS CV Optimizer](https://github.com/Yassine-Benchekroun/ats-cv-optimizer) | Local AI tool that tailors a master CV to a job description and exports an ATS-friendly PDF | FastAPI · Streamlit · Ollama · Pydantic |
 | [AI Internship Hunter](https://github.com/Yassine-Benchekroun/ai-internship-hunter-dashboard) | Opportunity dashboard with application tracking and email drafts | Supabase/PostgreSQL · TypeScript · JavaScript · GitHub Actions |
 | [E-commerce Storefront](https://github.com/Yassine-Benchekroun/Custom-E-commerce-Storefront-Cart-System) | Responsive store with zoom galleries, live cart and 4-state inventory tracking | HTML · CSS · JavaScript |
-| [SmartDeadline](https://github.com/Yassine-Benchekroun/smart-deadline) | Android app (in development) for tracking household, vehicle, personal and university deadlines in Morocco, with reminders, calendar and admin tools | Flutter · Dart · Supabase/PostgreSQL · Edge Functions |
+| [SmartDeadline](https://github.com/Yassine-Benchekroun/smart-deadline) | Android app (in development) for tracking deadlines by category in Morocco. **Voice mode:** speak in Darija, French or English and AI turns it into tasks and deadlines, which you review before saving. Also supports several named cars and homes, reminders and notifications, and in-app updates | Flutter · Dart · Supabase/PostgreSQL · Edge Functions · Deepgram · Gemini |
 | [ClassiBench](https://github.com/Yassine-Benchekroun/ClassiBench-ML-Comparison) | Benchmark of logistic regression vs. SVM kernels | scikit-learn · pandas |
 
 ## 🛠 Tech stack

@@ -10,7 +10,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | [DentaVision AI](https://github.com/Yassine-Benchekroun/cephalometric-landmark-detection) | Detects 19 cephalometric landmarks on X-rays and runs Steiner analysis; peak SDR 80.28% on the ISBI 2015 benchmark | PyTorch · EfficientNet-B4 · OpenCV · Streamlit |
-| [ATS CV Optimizer](https://github.com/Yassine-Benchekroun/ats-cv-optimizer) | Local AI tool that tailors a master CV to a job description and exports an ATS-friendly PDF | FastAPI · Streamlit · Ollama · Pydantic |
+| [CV Studio](https://github.com/Yassine-Benchekroun/cv-studio) | Fine-tuned Qwen3 14B & 4B models that tailor a LaTeX master CV to a job posting as a one-page PDF, with a fact guard against invented details and a knapsack optimizer that keeps the best content | Unsloth · QLoRA/LoRA · Ollama · LaTeX · GitHub Actions |
 | [AI Internship Hunter](https://github.com/Yassine-Benchekroun/ai-internship-hunter-dashboard) | Opportunity dashboard with application tracking and email drafts | Supabase/PostgreSQL · TypeScript · JavaScript · GitHub Actions |
 | [E-commerce Storefront](https://github.com/Yassine-Benchekroun/Custom-E-commerce-Storefront-Cart-System) | Responsive store with zoom galleries, live cart and 4-state inventory tracking | HTML · CSS · JavaScript |
 | [SmartDeadline](https://github.com/Yassine-Benchekroun/smart-deadline) | Android app (in development) for tracking deadlines by category in Morocco. **Voice mode:** speak in Darija, French or English and AI turns it into tasks and deadlines, which you review before saving. Also supports several named cars and homes, reminders and notifications, and in-app updates | Flutter · Dart · Supabase/PostgreSQL · Edge Functions · Deepgram · Gemini |

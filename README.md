@@ -1,6 +1,6 @@
 # Hi, I'm Yassine Hamda Benchekroun 👋
 
-**Third-year AI Engineering student at UEMF (Fez, Morocco)**, focused on machine learning and computer vision, and on turning models into complete applications, from database to user interface.
+**Fourth-year AI Engineering student at UEMF (Fez, Morocco)**, focused on machine learning and computer vision, and on turning models into complete applications, from database to user interface.
 
 🎯 **Open to internships (2–3 months) starting July 2027**
 🌐 **Portfolio:** [yassine-benchekroun.github.io](https://yassine-benchekroun.github.io)
